@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title description">
+  <title id="title">The World on Thursday — 3 December 2026</title>
+  <desc id="description">A newspaper front page about attacks on shipping at Hormuz, bitcoin's encryption scare, six world news briefs, three shorter dispatches and the day's closing markets. The strait illustration is abstract, not a navigational map.</desc>
+  <defs>
+    <style>
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+      .sans { font-family: Helvetica, Arial, sans-serif; }
+      .label { font-family: Helvetica, Arial, sans-serif; font-weight: 700; letter-spacing: 1.45px; }
+      .headline { font-family: Georgia, 'Times New Roman', serif; font-size: 20px; }
+      .detail { font-family: Helvetica, Arial, sans-serif; font-size: 15px; }
+      .rule { fill: none; stroke: #191919; stroke-width: 0.7; }
+      text { fill: #191919; }
+      .red { fill: #B33A2B; }
+      .blue { fill: #27436B; }
+      .paper { fill: #F7F2E7; }
+    </style>
+  </defs>
+
+  <!-- All live type is set by hand inside the 48 px page margins. -->
+  <rect width="1024" height="1024" fill="#F7F2E7"/>
+  <g id="masthead">
+    <text x="512" y="57" text-anchor="middle" class="label" font-size="10.5" letter-spacing="2.7">ONE DAY · ONE PICTURE · THE WORLD</text>
+    <text x="512" y="119" text-anchor="middle" class="serif" font-size="64" letter-spacing="2.65">THE WORLD ON THURSDAY</text>
+    <path class="rule" d="M48 132.5H976"/>
+    <text x="48" y="154" class="serif" font-size="16">3 December 2026</text>
+    <text x="976" y="154" text-anchor="end" class="sans" font-size="13">World mood: <tspan class="red" font-weight="700" letter-spacing="1">ON EDGE</tspan></text>
+    <path d="M48 168H976" fill="none" stroke="#191919" stroke-width="3"/>
+  </g>
+
+  <g id="hormuz">
+    <text x="48" y="191" class="label red" font-size="11.5">HORMUZ — SHIPPING UNDER FIRE</text>
+    <text x="48" y="237" class="serif" font-size="44">Iran fires on shipping</text>
+    <text x="48" y="283" class="serif" font-size="44">in the Strait of Hormuz</text>
+
+    <!-- Two ink shorelines leave a narrow paper channel; marks are ships. -->
+    <g id="abstract-strait" aria-label="Abstract strait with three ships">
+      <g transform="translate(624 205)">
+        <rect width="130" height="92" fill="#F7F2E7"/>
+        <path fill="#191919" d="M0 0H130V17C119 14 112 17 104 22C95 28 87 22 81 27C74 32 75 38 67 39C58 41 55 33 48 34C40 35 36 44 27 44C16 44 13 35 0 37Z"/>
+        <path fill="#191919" d="M0 78C12 82 24 77 32 70C40 63 48 68 56 65C66 61 67 52 76 51C85 50 88 57 97 54C108 51 112 42 121 43L130 45V92H0Z"/>
+        <path d="M5 59C21 67 34 57 49 54S66 49 77 43S102 35 125 32" fill="none" stroke="#27436B" stroke-width="1.2" stroke-dasharray="3 3" stroke-linecap="round"/>
+        <g transform="translate(22 61) rotate(-10)" fill="#191919" stroke="#191919" stroke-width="1" stroke-linejoin="round">
+          <path d="M-6-1H6L3.5 2H-3.5Z"/>
+          <path d="M-1-1V-7M-1-5H3" fill="none"/>
+        </g>
+        <g transform="translate(64 49) rotate(-24)" fill="#B33A2B" stroke="#B33A2B" stroke-width="1" stroke-linejoin="round">
+          <path d="M-6-1H6L3.5 2H-3.5Z"/>
+          <path d="M-1-1V-7M-1-5H3" fill="none"/>
+        </g>
+        <g transform="translate(108 34) rotate(-6)" fill="#191919" stroke="#191919" stroke-width="1" stroke-linejoin="round">
+          <path d="M-6-1H6L3.5 2H-3.5Z"/>
+          <path d="M-1-1V-7M-1-5H3" fill="none"/>
+        </g>
+      </g>
+      <text x="689" y="313" text-anchor="middle" class="sans blue" font-size="9.5" letter-spacing="1">STRAIT OF HORMUZ</text>
+    </g>
+
+    <text x="48" y="334" class="sans" font-size="19">Iran’s Revolutionary Guard fired anti-ship cruise missiles at commercial vessels,</text>
+    <text x="48" y="359" class="sans" font-size="19">some under US naval protection; it said a tanker exploded after hitting a sea mine.</text>
+    <text x="48" y="384" class="sans" font-size="19">Three Senate Democrats moved to cut funding for the US blockade.</text>
+
+    <path class="rule" d="M778 187V419"/>
+    <g id="hormuz-statistics">
+      <text x="801" y="265" class="serif red" font-size="84">25</text>
+      <text x="802" y="286" class="sans" font-size="14.5">vessels immobilised</text>
+      <text x="802" y="303" class="sans" font-size="14.5">near Hormuz Island</text>
+      <text x="802" y="320" class="sans blue" font-size="12">under the US embargo</text>
+      <text x="801" y="379" class="serif red" font-size="64">15+</text>
+      <text x="802" y="400" class="sans" font-size="13">ships struck in the campaign</text>
+      <text x="802" y="417" class="sans" font-size="13">since late November</text>
+    </g>
+  </g>
+
+  <g id="bitcoin">
+    <rect x="48.5" y="439.5" width="927" height="136" class="rule"/>
+    <text x="64" y="459" class="label blue" font-size="10.5">MARKETS — THE ENCRYPTION SCARE</text>
+    <text x="64" y="494" class="serif" font-size="30">Bitcoin crashes to a two-year low</text>
+    <text x="64" y="526" class="sans" font-size="17">NSA and eight tech giants urged a post-quantum shift. Bitcoin fell 12% to</text>
+    <text x="64" y="550" class="sans" font-size="17">$52,021, touching below $50,900 — a low since August 2024 — as investors fled to gold.</text>
+    <path class="rule" d="M783 454V561"/>
+    <text x="802" y="511" class="serif red" font-size="54">$4B</text>
+    <text x="802" y="534" class="sans" font-size="12">realised bitcoin losses</text>
+    <text x="802" y="550" class="sans" font-size="12">in one day; most on record</text>
+    <text x="802" y="566" class="sans blue" font-size="11">(Glassnode)</text>
+  </g>
+
+  <g id="day-in-brief">
+    <text x="48" y="600" class="label" font-size="12">THE DAY IN BRIEF</text>
+    <text x="976" y="600" text-anchor="end" class="sans blue" font-size="10.5" letter-spacing="1.2">WORLD / THURSDAY 3 DECEMBER 2026</text>
+    <!-- Three rows, two columns. Each rule sits in the space between cells. -->
+    <path class="rule" d="M48 610H976 M48 696H976 M48 783H976 M512 610V866"/>
+
+    <g id="kyiv">
+      <text x="48" y="625" class="label blue" font-size="10.5">KYIV</text>
+      <text x="48" y="647" class="headline">Missile hits a Kyiv</text>
+      <text x="48" y="668" class="headline">shopping centre</text>
+      <text x="48" y="687" class="detail">Russian strike kills at least four; Zelenskyy seeks air defences.</text>
+    </g>
+    <g id="jerusalem">
+      <text x="534" y="625" class="label blue" font-size="10.5">JERUSALEM</text>
+      <text x="534" y="647" class="headline">Eisenkot back on track</text>
+      <text x="534" y="668" class="headline">to oust Netanyahu</text>
+      <text x="534" y="687" class="detail">Six Bennett partners split; government due Sunday.</text>
+    </g>
+
+    <g id="climate">
+      <text x="48" y="712" class="label blue" font-size="10.5">CLIMATE</text>
+      <text x="48" y="734" class="headline">World passes 2°C</text>
+      <text x="48" y="755" class="headline">for a month</text>
+      <text x="48" y="774" class="detail">November: about +2.05°C above pre-industrial, a first.</text>
+    </g>
+    <g id="kathmandu">
+      <text x="534" y="712" class="label blue" font-size="10.5">KATHMANDU</text>
+      <text x="534" y="734" class="headline">Nepal declares 3,915</text>
+      <text x="534" y="755" class="headline">missing dead</text>
+      <text x="534" y="774" class="detail">Missing since August’s floods, authorities confirm.</text>
+    </g>
+
+    <g id="new-delhi">
+      <text x="48" y="799" class="label blue" font-size="10.5">NEW DELHI</text>
+      <text x="48" y="821" class="headline">India votes to</text>
+      <text x="48" y="842" class="headline">expand Parliament</text>
+      <text x="48" y="861" class="detail">Rajya Sabha: 177–65 to expand and redraw the map.</text>
+    </g>
+    <g id="washington">
+      <text x="534" y="799" class="label blue" font-size="10.5">WASHINGTON</text>
+      <text x="534" y="821" class="headline">Huang: Nvidia chips</text>
+      <text x="534" y="842" class="headline">are being smuggled</text>
+      <text x="534" y="861" class="detail">Chips trained Iranian-owned satellite AI targeting US bases.</text>
+    </g>
+  </g>
+
+  <g id="short-dispatches">
+    <path class="rule" d="M48 874H976 M354 883V914 M666 883V914"/>
+    <text x="48" y="887" class="label blue" font-size="9.5">PORT-AU-PRINCE</text>
+    <text x="48" y="900" class="sans" font-size="11.5">Haiti reopens its main public hospital after</text>
+    <text x="48" y="913" class="sans" font-size="11.5">two earlier attempts ended in gang gunfire.</text>
+    <text x="371" y="887" class="label blue" font-size="9.5">BEIJING</text>
+    <text x="371" y="900" class="sans" font-size="11.5">Xi and Kim agree to deepen cooperation as</text>
+    <text x="371" y="913" class="sans" font-size="11.5">Kim Jong Un ends his state visit to China.</text>
+    <text x="683" y="887" class="label blue" font-size="9.5">KHARTOUM</text>
+    <text x="683" y="900" class="sans" font-size="11.5">The UN warns of famine risk across Sudan,</text>
+    <text x="683" y="913" class="sans" font-size="11.5">South Sudan and Somalia.</text>
+  </g>
+
+  <g id="markets-ticker">
+    <rect x="48" y="922" width="928" height="40" fill="#191919"/>
+    <text x="64" y="938" class="sans paper" font-size="16">MARKETS — THURSDAY’S CLOSE — S&amp;P 500 7,405.98 +0.06% · NASDAQ 24,773.02 +0.34% · DOW 51,156.87 −0.20%</text>
+    <text x="64" y="956" class="sans paper" font-size="16">GOLD $3,771 +2.48% · BRENT $92.94 −2.51% · WTI $84.36 −3.02% · BITCOIN $52,021 −11.96%</text>
+  </g>
+  <text x="48" y="974" class="sans" font-size="9.5">Compiled from the day's wire reports (AP, Reuters, AFP) — Thursday 3 December 2026.</text>
+</svg>
